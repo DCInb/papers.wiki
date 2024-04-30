@@ -1,0 +1,1 @@
+1. [An infrared transient from a star engulfing a planet](https://ui.adsabs.harvard.edu/abs/2023Natur.617...55D/abstract) by K. De et al. 2023
