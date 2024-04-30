@@ -4,3 +4,15 @@
     * [Hydrodynamic simulations of the interaction between giant stars and planets](https://ui.adsabs.harvard.edu/abs/2016MNRAS.458..832S/abstract) by Jan E. Staff et al. 2016
     * [Hydrodynamics and Survivability during Post-main-sequence Planetary Engulfment](https://ui.adsabs.harvard.edu/abs/2023ApJ...954..176Y/abstract) by R. Yarza et al. 2023
 2. Stellar merger(star-star):
+    * [A magnetic massive star has experienced a stellar merger](https://ui.adsabs.harvard.edu/abs/2024arXiv240410167F/abstract) by A.J. Frost et al. 2024
+    * [Pre-explosion Spiral Mass Loss of a Binary Star Merger](https://ui.adsabs.harvard.edu/abs/2017ApJ...850...59P/abstract) by O. Pejcha et al. 2017
+3. White dwarf mergers:
+    * [A massive white-dwarf merger product before final collapse](https://ui.adsabs.harvard.edu/abs/2019Natur.569..684G/abstract) by V.V. Gvaramadze et al. 2019
+    * [Magnetically powered outbursts from white dwarf mergers](https://ui.adsabs.harvard.edu/abs/2014MNRAS.438..169B/abstract) by A. M. Beloborodov, 2014
+    * [The Post-merger Magnetized Evolution of White Dwarf Binaries: The Double-degenerate Channel of Sub-Chandrasekhar Type Ia Supernovae and the Formation of Magnetized White Dwarfs](https://ui.adsabs.harvard.edu/abs/2013ApJ...773..136J/abstract) by Suoqing Ji et al. 2013
+    * [Head-on Collisions of White Dwarfs in Triple Systems Could Explain Type Ia Supernovae](https://ui.adsabs.harvard.edu/abs/2013ApJ...778L..37K/abstract) by D. Kushnir et al. 2013
+4. Neutron star mergers:
+    * [Producing Ultrastrong Magnetic Fields in Neutron Star Mergers](https://ui.adsabs.harvard.edu/abs/2006Sci...312..719P/abstract) by Price & Rosswog, 2006
+    * [Local simulations of the magnetized Kelvin-Helmholtz instability in neutron-star mergers](https://ui.adsabs.harvard.edu/abs/2010A%26A...515A..30O/abstract) by M. Obergaulinger et al. 2010
+    * [Jets from Neutron-Star Merger Remnants and Massive Blue Kilonovae](https://ui.adsabs.harvard.edu/abs/2023PhRvL.131w1402C/abstract) by Combi & Siegel 2023
+    * [Large Eddy Simulations of Magnetized Mergers of Black Holes and Neutron Stars](https://ui.adsabs.harvard.edu/abs/2024arXiv240309770I/abstract) by M. R. Izquierdo et al. 2024
