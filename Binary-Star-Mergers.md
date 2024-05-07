@@ -8,7 +8,8 @@
     * [Pre-explosion Spiral Mass Loss of a Binary Star Merger](https://ui.adsabs.harvard.edu/abs/2017ApJ...850...59P/abstract) by O. Pejcha et al. 2017
 3. White dwarf mergers:
     * [A massive white-dwarf merger product before final collapse](https://ui.adsabs.harvard.edu/abs/2019Natur.569..684G/abstract) by V.V. Gvaramadze et al. 2019
-    * [Magnetically powered outbursts from white dwarf mergers](https://ui.adsabs.harvard.edu/abs/2014MNRAS.438..169B/abstract) by A. M. Beloborodov, 2014
+    * [Binary star origin of high field magnetic white dwarfs](https://ui.adsabs.harvard.edu/abs/2008MNRAS.387..897T/abstract) by C.A. Tout et al. 2008
+    * [Magnetically powered outbursts from white dwarf mergers](https://ui.adsabs.harvard.edu/abs/2014MNRAS.438..169B/abstract) by A. M. Beloborodov 2014
     * [The Post-merger Magnetized Evolution of White Dwarf Binaries: The Double-degenerate Channel of Sub-Chandrasekhar Type Ia Supernovae and the Formation of Magnetized White Dwarfs](https://ui.adsabs.harvard.edu/abs/2013ApJ...773..136J/abstract) by Suoqing Ji et al. 2013
     * [Head-on Collisions of White Dwarfs in Triple Systems Could Explain Type Ia Supernovae](https://ui.adsabs.harvard.edu/abs/2013ApJ...778L..37K/abstract) by D. Kushnir et al. 2013
 4. Neutron star mergers:
