@@ -1,1 +1,1 @@
-[1]
+1. [Light-curve Model for Luminous Red Novae and Inferences about the Ejecta of Stellar Mergers](https://ui.adsabs.harvard.edu/abs/2022ApJ...938....5M/abstract) by Matsumoto & Metzger 2022
