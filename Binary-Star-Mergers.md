@@ -5,6 +5,7 @@
     * [Hydrodynamics and Survivability during Post-main-sequence Planetary Engulfment](https://ui.adsabs.harvard.edu/abs/2023ApJ...954..176Y/abstract) by R. Yarza et al. 2023
 2. Stellar merger(star-star):
     * [A magnetic massive star has experienced a stellar merger](https://ui.adsabs.harvard.edu/abs/2024arXiv240410167F/abstract) by A.J. Frost et al. 2024
+    * [Stellar mergers as the origin of magnetic massive stars](https://ui.adsabs.harvard.edu/abs/2019Natur.574..211S/abstract) by Fabian Schneider et al. 2019
     * [Magnetic Field Amplification During the Common Envelope Phase](https://ui.adsabs.harvard.edu/abs/2016MNRAS.462L.121O/abstract) by O. Ohlmann et al. 2016
     * [Pre-explosion Spiral Mass Loss of a Binary Star Merger](https://ui.adsabs.harvard.edu/abs/2017ApJ...850...59P/abstract) by S.T. Pejcha et al. 2017
 3. White dwarf mergers:
