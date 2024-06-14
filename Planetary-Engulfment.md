@@ -1,0 +1,1 @@
+1. [Hydrodynamics and survivability during post-main-sequence planetary engulfment](https://ui.adsabs.harvard.edu/abs/2023ApJ...954..176Y/abstract) by R. Yarza et al. 2023
