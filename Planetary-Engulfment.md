@@ -1,1 +1,2 @@
 1. [Hydrodynamics and survivability during post-main-sequence planetary engulfment](https://ui.adsabs.harvard.edu/abs/2023ApJ...954..176Y/abstract) by R. Yarza et al. 2023
+2. [Formation of sdB-stars via common envelope ejection by substellar companions](https://ui.adsabs.harvard.edu/abs/2020A%26A...642A..97K/abstract) by M. Kramer et al. 2020
