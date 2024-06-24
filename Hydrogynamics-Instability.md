@@ -1,0 +1,1 @@
+1. [Dynamic mitigation of instabilities](https://ui.adsabs.harvard.edu/abs/2012PhPl...19b4503K/abstract) by S. Kawata, 2012
