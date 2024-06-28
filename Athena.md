@@ -1,0 +1,2 @@
+1. [Migration of Accreting Planets and Black Holes in Disks](https://arxiv.org/abs/2405.00296) by JT Launen et al. 2024
+2. [Runaway Coalescence at the Onset of Common Envelope Episodes](https://ui.adsabs.harvard.edu/abs/2018ApJ...863....5M/abstract) by M. Macleod et al. 2018
