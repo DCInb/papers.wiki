@@ -4,3 +4,4 @@
 3. [On the structure of contact binaries. III. Mass and energy flow.](https://ui.adsabs.harvard.edu/abs/1979ApJ...229..223S/abstract) by Shu F.H. et al. 1979
 4. [Pre-explosion Spiral Mass Loss of a Binary Star Merger](https://ui.adsabs.harvard.edu/abs/2017ApJ...850...59P/abstract) by Pejcha O. et al. 2017
 5. [Binary stellar mergers with marginally bound ejecta: excretion discs, inflated envelopes, outflows, and their luminous transients](https://ui.adsabs.harvard.edu/abs/2016MNRAS.461.2527P/abstract)  by Pejcha O. et al. 2016
+6. [Bound Outflows, Unbound Ejecta, and the Shaping of Bipolar Remnants during Stellar Coalescence](https://ui.adsabs.harvard.edu/abs/2018ApJ...868..136M/abstract) by Macleod et al. 2018
