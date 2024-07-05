@@ -14,6 +14,8 @@
     * [Magnetically powered outbursts from white dwarf mergers](https://ui.adsabs.harvard.edu/abs/2014MNRAS.438..169B/abstract) by A. M. Beloborodov 2014
     * [The Post-merger Magnetized Evolution of White Dwarf Binaries: The Double-degenerate Channel of Sub-Chandrasekhar Type Ia Supernovae and the Formation of Magnetized White Dwarfs](https://ui.adsabs.harvard.edu/abs/2013ApJ...773..136J/abstract) by Suoqing Ji et al. 2013
     * [Head-on Collisions of White Dwarfs in Triple Systems Could Explain Type Ia Supernovae](https://ui.adsabs.harvard.edu/abs/2013ApJ...778L..37K/abstract) by D. Kushnir et al. 2013
+    * [Large-scale ordered magnetic fields generated in mergers of helium white dwarfs](https://arxiv.org/abs/2407.02566) by Pakmor et al. 2024
+
 4. Neutron star mergers:
     * [Producing Ultrastrong Magnetic Fields in Neutron Star Mergers](https://ui.adsabs.harvard.edu/abs/2006Sci...312..719P/abstract) by Price & Rosswog, 2006
     * [Local simulations of the magnetized Kelvin-Helmholtz instability in neutron-star mergers](https://ui.adsabs.harvard.edu/abs/2010A%26A...515A..30O/abstract) by M. Obergaulinger et al. 2010
