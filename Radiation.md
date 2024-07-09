@@ -1,1 +1,1 @@
-[The need to refine the standard recombination theory and the Hubble tension problem](https://arxiv.org/abs/2407.04983) by A.V. Shepelev 2024
+1. [The need to refine the standard recombination theory and the Hubble tension problem](https://arxiv.org/abs/2407.04983) by A.V. Shepelev 2024
