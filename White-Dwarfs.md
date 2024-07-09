@@ -1,0 +1,1 @@
+1. [Massive White Dwarfs in the 100 pc Sample: Magnetism, Rotation, Pulsations, and the Merger Fraction](https://arxiv.org/abs/2407.04827) by G. Jewett et al. 2024
