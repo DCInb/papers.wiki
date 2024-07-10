@@ -1,1 +1,2 @@
 1. [Massive White Dwarfs in the 100 pc Sample: Magnetism, Rotation, Pulsations, and the Merger Fraction](https://arxiv.org/abs/2407.04827) by G. Jewett et al. 2024
+2. [All known Type Ia supernovae models fail to reproduce the observed bolometric luminosity-width correlation](https://arxiv.org/abs/2407.06859) by A. Sharon & D. Kushnir 2024
