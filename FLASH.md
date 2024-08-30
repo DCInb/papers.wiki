@@ -1,0 +1,1 @@
+1. [Benchmarking with Supernovae: A Performance Study of the FLASH Code](https://arxiv.org/abs/2408.16084) by J. Martin et al. 2024
