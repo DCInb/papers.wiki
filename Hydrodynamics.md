@@ -1,0 +1,1 @@
+1. [Mapping Initial Hydrostatic Models in Godunov Codes](https://ui.adsabs.harvard.edu/abs/2002ApJS..143..539Z/abstract) by M. Zingale et al. 2000
