@@ -1,1 +1,2 @@
 1. [Mapping Initial Hydrostatic Models in Godunov Codes](https://ui.adsabs.harvard.edu/abs/2002ApJS..143..539Z/abstract) by M. Zingale et al. 2000
+2. [Well-Balanced Hydrodynamics for the Piecewise Parabolic Method with Characteristic Tracing](https://arxiv.org/abs/2409.01848v1) by M. Zingale et al. 2024
