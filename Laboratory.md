@@ -1,3 +1,4 @@
 1. [Turbulent amplification of magnetic fields in laboratory laser-produced shock waves](https://ui.adsabs.harvard.edu/abs/2014NatPh..10..520M/abstract) by J. Meinecke et al. 2014
 2. [Laboratory formation of a scaled protostellar jet by coaligned poloidal magnetic field](https://ui.adsabs.harvard.edu/abs/2014Sci...346..325A/abstract) by B. Albertazzi et al. 2014
-3. [The effect of external magnetic field on the linear stage evolution of Kelvin–Helmholtz instability in laser driven plasm](https://ui.adsabs.harvard.edu/abs/2019HEDP...31...47S/abstract) by W. Sun, J. Y. Zhong et al. 2019
+3. [The effect of external magnetic field on the linear stage evolution of Kelvin–Helmholtz instability in laser driven plasma](https://ui.adsabs.harvard.edu/abs/2019HEDP...31...47S/abstract) by W. Sun, J. Y. Zhong et al. 2019
+4. [Viewing Explosion Models of Type Ia Supernovae through Insights from Terrestrial Cellular Detonation](https://ui.adsabs.harvard.edu/abs/2024PhRvL.133l1201I/abstract) by I. Kazuya & M. Keiichi 2024
