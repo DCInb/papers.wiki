@@ -1,1 +1,2 @@
 1. [Benchmarking with Supernovae: A Performance Study of the FLASH Code](https://arxiv.org/abs/2408.16084) by J. Martin et al. 2024
+2. [Gray Radiation Hydrodynamics with the FLASH Code for Astrophysical Applications](https://ui.adsabs.harvard.edu/abs/2019ApJ...876..148C/abstract) by E. Chatzopolous & K. Weide 2019
