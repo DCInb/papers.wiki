@@ -1,2 +1,3 @@
 1. [Dynamic mitigation of instabilities](https://ui.adsabs.harvard.edu/abs/2012PhPl...19b4503K/abstract) by S. Kawata, 2012
 2. [Dynamo action by differential rotation in a stably stratified stellar interior](https://ui.adsabs.harvard.edu/abs/2002A%26A...381..923S/abstract) by H. Spruit 2012 (Spruit dynamo)
+3. [The adiabatic stability of stars containing magnetic fields-I.Toroidal fields](https://ui.adsabs.harvard.edu/abs/1973MNRAS.161..365T/abstract) by R. Taylor 1973 (Taylor instability)
