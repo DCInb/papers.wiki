@@ -1,2 +1,4 @@
 1. [Migration of Accreting Planets and Black Holes in Disks](https://arxiv.org/abs/2405.00296) by JT Launen et al. 2024
 2. [Runaway Coalescence at the Onset of Common Envelope Episodes](https://ui.adsabs.harvard.edu/abs/2018ApJ...863....5M/abstract) by M. Macleod et al. 2018
+3. [Post-dynamical inspiral phase of common envelope evolution: Binary orbit evolution and angular momentum transport](https://ui.adsabs.harvard.edu/abs/2023A%26A...674A.121G/abstract) by Gagnier & Pejcha 2023
+4. [Post-dynamical inspiral phase of common envelope evolution. The role of magnetic fields](https://ui.adsabs.harvard.edu/abs/2024A%26A...683A...4G/abstract) by Gagnier & Pejcha 2024
