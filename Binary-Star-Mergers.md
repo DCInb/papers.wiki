@@ -22,3 +22,5 @@
     * [Jets from Neutron-Star Merger Remnants and Massive Blue Kilonovae](https://ui.adsabs.harvard.edu/abs/2023PhRvL.131w1402C/abstract) by Combi & Siegel 2023
     * [Large Eddy Simulations of Magnetized Mergers of Black Holes and Neutron Stars](https://ui.adsabs.harvard.edu/abs/2024arXiv240309770I/abstract) by M. R. Izquierdo et al. 2024
     * [Neutron stars colliding with binary companions: formation of hypervelocity stars, pulsar planets, bumpy superluminous supernovae and Thorne-Żytkow objects](https://ui.adsabs.harvard.edu/abs/2022MNRAS.517.4544H/abstract) by R. Hirai et al. 2022
+5. General:
+    * [Binary stars in the new millennium](https://ui.adsabs.harvard.edu/abs/2024PrPNP.13404083C/abstract) by Chen Xuefei, Han Zhanwen 2024
