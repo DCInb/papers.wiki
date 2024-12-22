@@ -24,3 +24,5 @@
     * [Neutron stars colliding with binary companions: formation of hypervelocity stars, pulsar planets, bumpy superluminous supernovae and Thorne-Żytkow objects](https://ui.adsabs.harvard.edu/abs/2022MNRAS.517.4544H/abstract) by R. Hirai et al. 2022
 5. General:
     * [Binary stars in the new millennium](https://ui.adsabs.harvard.edu/abs/2024PrPNP.13404083C/abstract) by Chen Xuefei, Han Zhanwen 2024
+    * [Evolution of binary stars and the effect of tides on binary populations](https://ui.adsabs.harvard.edu/abs/2002MNRAS.329..897H/abstract) by Herley, Tout et al. 2002
+
