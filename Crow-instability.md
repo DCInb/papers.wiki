@@ -1,0 +1,1 @@
+1. [Stability theory for a pair of trailing vortices](https://ui.adsabs.harvard.edu/abs/1970AIAAJ...8.2172C/abstract) by S. C. Crow 1970
