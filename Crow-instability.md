@@ -1,1 +1,2 @@
 1. [Stability theory for a pair of trailing vortices](https://ui.adsabs.harvard.edu/abs/1970AIAAJ...8.2172C/abstract) by S. C. Crow 1970
+2. [Feasibility of an experiment on clumping induced by the Crow instability along a shocked cylinder](https://pubs.aip.org/aip/pop/article/31/6/062103/3298197/Feasibility-of-an-experiment-on-clumping-induced): experimental design by M. Wandas et al. 2004
