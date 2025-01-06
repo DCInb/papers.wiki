@@ -29,4 +29,4 @@
 5. General:
     * [Binary stars in the new millennium](https://ui.adsabs.harvard.edu/abs/2024PrPNP.13404083C/abstract) by Chen Xuefei, Han Zhanwen 2024
     * [Evolution of binary stars and the effect of tides on binary populations](https://ui.adsabs.harvard.edu/abs/2002MNRAS.329..897H/abstract) by Herley, Tout et al. 2002
-
+    * [Magnetic fields of degenerate stars.](https://ui.adsabs.harvard.edu/abs/1992ARA%26A..30..143C/abstract) by Chanmugam 1992
