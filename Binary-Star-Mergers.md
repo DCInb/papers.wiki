@@ -16,6 +16,10 @@
     * [Head-on Collisions of White Dwarfs in Triple Systems Could Explain Type Ia Supernovae](https://ui.adsabs.harvard.edu/abs/2013ApJ...778L..37K/abstract) by D. Kushnir et al. 2013
     * [Large-scale ordered magnetic fields generated in mergers of helium white dwarfs](https://arxiv.org/abs/2407.02566) by Pakmor et al. 2024
     * [Supernova Shocks Cannot Explain the Inflated State of Hypervelocity Runaways from White Dwarf Binaries](https://arxiv.org/abs/2407.03424) by A. Bhat et al. 2024
+    * [Merging binary stars and the magnetic white dwarfs](https://ui.adsabs.harvard.edu/abs/2015MNRAS.447.1713B/abstract) by G. P. Briggs et al. 2015
+    * [The origin of magnetism on the upper main sequence](https://ui.adsabs.harvard.edu/abs/2009MNRAS.400L..71F/abstract) by L. Ferrario et al. 2009
+
+
 4. Neutron star mergers:
     * [Producing Ultrastrong Magnetic Fields in Neutron Star Mergers](https://ui.adsabs.harvard.edu/abs/2006Sci...312..719P/abstract) by Price & Rosswog, 2006
     * [Local simulations of the magnetized Kelvin-Helmholtz instability in neutron-star mergers](https://ui.adsabs.harvard.edu/abs/2010A%26A...515A..30O/abstract) by M. Obergaulinger et al. 2010
