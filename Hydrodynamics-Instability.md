@@ -2,3 +2,4 @@
 2. [Dynamo action by differential rotation in a stably stratified stellar interior](https://ui.adsabs.harvard.edu/abs/2002A%26A...381..923S/abstract) by H. Spruit 2012 (Spruit dynamo)
 3. [The adiabatic stability of stars containing magnetic fields-I.Toroidal fields](https://ui.adsabs.harvard.edu/abs/1973MNRAS.161..365T/abstract) by R. Taylor 1973 (Taylor instability)
 4. [Modelling shear flows with smoothed particle hydrodynamics and gridbased methods](https://ui.adsabs.harvard.edu/abs/2010MNRAS.407.1933J/abstract) by Junk et al. 2010
+5. [Rossby wave instability in weakly ionized protoplanetary disks. I. azimuthal or vertical B-fields](https://arxiv.org/abs/2407.02103) by Cui Can et al. 2025
