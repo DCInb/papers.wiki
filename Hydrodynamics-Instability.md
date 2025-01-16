@@ -4,3 +4,4 @@
 4. [Modelling shear flows with smoothed particle hydrodynamics and gridbased methods](https://ui.adsabs.harvard.edu/abs/2010MNRAS.407.1933J/abstract) by Junk et al. 2010
 5. [Rossby wave instability in weakly ionized protoplanetary disks. I. azimuthal or vertical B-fields](https://arxiv.org/abs/2407.02103) by Cui Can et al. 2025
 6. [Rossby wave instability in accretion discs with large-scale poloidal magnetic fields](https://ui.adsabs.harvard.edu/abs/2013MNRAS.429.2748Y/abstract) by Cong Yu & Dong Lai 2013
+7. [Interplay between tidal flows and magnetic fields in nonlinear simulations of stellar and planetary convective envelopes](https://arxiv.org/abs/2501.08722) by Astoul & Barker 2024
