@@ -5,3 +5,4 @@
 4. [Pre-explosion Spiral Mass Loss of a Binary Star Merger](https://ui.adsabs.harvard.edu/abs/2017ApJ...850...59P/abstract) by Pejcha O. et al. 2017
 5. [Binary stellar mergers with marginally bound ejecta: excretion discs, inflated envelopes, outflows, and their luminous transients](https://ui.adsabs.harvard.edu/abs/2016MNRAS.461.2527P/abstract)  by Pejcha O. et al. 2016
 6. [Bound Outflows, Unbound Ejecta, and the Shaping of Bipolar Remnants during Stellar Coalescence](https://ui.adsabs.harvard.edu/abs/2018ApJ...868..136M/abstract) by Macleod et al. 2018
+7. [Common envelopes in massive stars III: The obstructive role of radiation transport in envelope ejection](https://arxiv.org/abs/2503.20432) by Mike Y. L. Lau et al. 2025
