@@ -1,0 +1,2 @@
+1. [The intriguing outcomes of double degenerate mergers](https://arxiv.org/abs/2503.00411) by L. Ferrario 2025
+2. [Spin evolution modeling for a newly-formed white dwarf resulting from binary white dwarf merger](https://arxiv.org/abs/2504.03199v1) by Yanchang Chen 2025
