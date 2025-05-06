@@ -2,3 +2,4 @@
 2. [Laboratory formation of a scaled protostellar jet by coaligned poloidal magnetic field](https://ui.adsabs.harvard.edu/abs/2014Sci...346..325A/abstract) by B. Albertazzi et al. 2014
 3. [The effect of external magnetic field on the linear stage evolution of Kelvin–Helmholtz instability in laser driven plasma](https://ui.adsabs.harvard.edu/abs/2019HEDP...31...47S/abstract) by W. Sun, J. Y. Zhong et al. 2019
 4. [Viewing Explosion Models of Type Ia Supernovae through Insights from Terrestrial Cellular Detonation](https://ui.adsabs.harvard.edu/abs/2024PhRvL.133l1201I/abstract) by I. Kazuya & M. Keiichi 2024
+5. [Record Magnetic Field Generation by Laser-Driven Capacitor-Coil Targets](https://arxiv.org/abs/2505.02332) by Lan Gao et al. 2025
