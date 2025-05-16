@@ -1,0 +1,1 @@
+1. [Generation of magnetic fields around black hole accretion discs due to non conservative radiation fields](https://arxiv.org/abs/2505.10460) by M. Vyas & A. Peer 2025
