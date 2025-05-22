@@ -7,4 +7,4 @@
 7. [Radiation and Magnetic Pressure Support in Accretion Disks around Supermassive Black Holes and The Physical Origin of the Extreme Ultraviolet to Soft X-ray Spectrum](https://arxiv.org/abs/2505.09671) by Jiang Yanfei et al. 2025
 8. [Accretion of AGN Stars under Influence of Disk Geometry](https://arxiv.org/abs/2505.13951) by Yi-Xian Chen, Jiang Yanfei et al. 2025
 * related works:
-* [Numerical modeling the mass feeding rates onto accretion-modified stars embedded within AGN disks](https://arxiv.org/abs/2505.15048) by Yang Luo and Jianmin Wang 2025
+  * [Numerical modeling the mass feeding rates onto accretion-modified stars embedded within AGN disks](https://arxiv.org/abs/2505.15048) by Yang Luo and Jianmin Wang 2025
