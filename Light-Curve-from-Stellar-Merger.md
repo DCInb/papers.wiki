@@ -4,3 +4,4 @@
 4. [Collisions of red giants in galactic nuclei](https://ui.adsabs.harvard.edu/abs/2024MNRAS.528.6193R/abstract) by T. Ryu et al. 2024
 5. [Simulating a stellar contact binary merger -- II. Obtaining a light curve](https://ui.adsabs.harvard.edu/abs/2024arXiv241206583H/abstract) by R. Hatfull & N. Ivanova 2024
 6. [Common envelopes in massive stars III: The obstructive role of radiation transport in envelope ejection]() by Mike Lau et al. 2025
+7. [Light curves and spectra for stellar collisions between main-sequence stars in galactic nuclei](https://arxiv.org/abs/2502.05265) by T. Ryu & Luc Dessart 2025
