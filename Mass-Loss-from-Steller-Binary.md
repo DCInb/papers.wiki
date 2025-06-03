@@ -8,3 +8,4 @@
 7. [Common envelopes in massive stars III: The obstructive role of radiation transport in envelope ejection](https://arxiv.org/abs/2503.20432) by Mike Y. L. Lau et al. 2025
 8. [Magnetically driven outflows in 3D common-envelope evolution of massive stars](https://arxiv.org/abs/2504.12213) by Marco Vetter et al. 2025
 9. [Rapid binary mass transfer: Circumbinary outflows and angular momentum losses](https://arxiv.org/abs/2505.21264) by Peter Scherbak et al. 2025
+10. [Common envelopes in massive stars III: The obstructive role of radiation transport in envelope ejection](https://arxiv.org/abs/2503.20506) by Mike Lau et al. 2025
