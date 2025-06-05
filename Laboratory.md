@@ -6,5 +6,5 @@
 6. [Determining Magnetic and Electric Field Generations in Laser-Driven Coil Targets](https://arxiv.org/abs/2505.02326) by Yang Zhang et al. 2025
 7. [Early evolution of super-Eddington accretion flow in tidal disruption events](https://arxiv.org/abs/2505.02434) by Erlin Qiao et al. 2025
 8. [Experimental evidence and theoretical analysis of photoionized plasma under x-ray radiation produced by an intense laser] by Feilu-Wang et al. 2008
-9. [Measurement of Time-Dependent Drive Flux on the Capsule for Indirectly Driven Inertial Confinement Fusion Experiments](https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.128.075001) by Xie Xuefei et al. 
+9. [Measurement of Time-Dependent Drive Flux on the Capsule for Indirectly Driven Inertial Confinement Fusion Experiments](https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.128.075001) by Xie Xuefei et al. 2022
 10. [Hybrid ablation–expansion model for laser interaction with low-density foams](https://pubs.aip.org/aip/pop/article/30/4/042704/2882959/Hybrid-ablation-expansion-model-for-laser) by L. Hudec et al. 2025
