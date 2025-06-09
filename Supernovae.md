@@ -3,3 +3,4 @@
 3. [TransFit: An Efficient Framework for Transient Light-Curve Fitting with Time-Dependent Radiative Diffusion](https://arxiv.org/abs/2505.13825) by Liangduan Liu et al. 2025
 4. [An Analytical Model for the Plateau Stage of Type II Supernovae](https://ui.adsabs.harvard.edu/abs/1993ApJ...414..712P/abstract) by Popov 1993
 5. [Type I supernovae. I - Analytic solutions for the early part of the light curve](https://ui.adsabs.harvard.edu/abs/1982ApJ...253..785A/abstract) by Arnett 1982
+6. [Analytic solutions for light curves of supernovae of Type II](https://ui.adsabs.harvard.edu/abs/1980ApJ...237..541A/abstract) by Arnett 1982
