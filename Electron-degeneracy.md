@@ -1,1 +1,1 @@
-1. [First-principles equation-of-state table of deuterium for inertial confinement fusion applications(https://journals.aps.org/prb/abstract/10.1103/PhysRevB.84.224109) by Suxin Hu et al. 2011
+1. [First-principles equation-of-state table of deuterium for inertial confinement fusion applications](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.84.224109) by Suxin Hu et al. 2011
