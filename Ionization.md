@@ -1,0 +1,3 @@
+1. [X-ray scattering measurements on imploding CH spheres at the National Ignition Facility](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.94.011202#supplemental) NIF 2016
+2. [Simulating x-ray Thomson scattering signals from high-density, millimetre-scale plasmas at the National Ignition Facility](https://pubs.aip.org/aip/pop/article/21/8/082709/953922/Simulating-x-ray-Thomson-scattering-signals-from) NIF 2014
+3. [Continuum lowering e A new perspective](https://www.sciencedirect.com/science/article/pii/S1574181814000287) by Crowley 2014
