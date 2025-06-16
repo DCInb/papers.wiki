@@ -1,2 +1,3 @@
 1. [EMRI + TDE = QPE: Periodic X-Ray Flares from Star-Disk Collisions in Galactic Nuclei](https://ui.adsabs.harvard.edu/abs/2023ApJ...957...34L/abstract) by Linial & Metzger 2023
-2. [QPEs from EMRI Debris Streams Impacting Accretion Disks in Galactic Nuclei](https://arxiv.org/pdf/2506.10096) by Linial & Metzger 2025
+2. [QPEs from EMRI Debris Streams Impacting Accretion Disks in Galactic Nuclei](https://arxiv.org/abs/2506.10096) by Linial & Metzger 2025
+3. [Multi-band Emission from Star-Disk Collision and Implications for Quasi-Periodic Eruptions](https://arxiv.org/abs/2506.11231) by Xiaoshan Huang, Linial & Yanfei Jiang 2025.
