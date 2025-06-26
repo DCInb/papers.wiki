@@ -1,2 +1,3 @@
 1. [Gyrokinetic simulations of turbulent transport](https://iopscience.iop.org/article/10.1088/0029-5515/50/4/043002) by X. Garbet et al. 2010 Review
 2. [Scale-dependent alignment in compressible magnetohydrodynamic turbulence](https://arxiv.org/abs/2504.15538) by James R. Beattie & Amitava Bhattacharjee 2025
+3. [Two-Loop Turbulent Helical Magnetohydrodynamics: Large-Scale Dynamo and Energy Spectrum](https://arxiv.org/abs/2506.20578) by Michal Hnatiˇc et al. 2025
