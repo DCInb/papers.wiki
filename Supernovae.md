@@ -5,3 +5,4 @@
 5. [Type I supernovae. I - Analytic solutions for the early part of the light curve](https://ui.adsabs.harvard.edu/abs/1982ApJ...253..785A/abstract) by Arnett 1982
 6. [Analytic solutions for light curves of supernovae of Type II](https://ui.adsabs.harvard.edu/abs/1980ApJ...237..541A/abstract) by Arnett 1982
 7. [Supernova Remnants with M dwarf surviving companions](https://arxiv.org/abs/2507.01331) by Guoquan Pan et al. 2025
+8. [Ejecta Wakes from Companion Interaction in Type Ia Supernova Remnants](https://ui.adsabs.harvard.edu/abs/2025ApJ...982...60P/abstract) by Prust et al. 2025
