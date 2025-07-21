@@ -1,1 +1,2 @@
 1. [Observational Properties of Thermal Emission from Relativistic Jets Embedded in AGN Disks](https://arxiv.org/abs/2505.16390) by Ken Chen and Zi-Gao Dai 2025
+2. [Reconnection-driven Flares in M87*: Proton-synchrotron Powered GeV Emission](https://arxiv.org/abs/2507.14002) by Hayk Hakobyan et al. 2025
