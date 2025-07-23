@@ -11,3 +11,4 @@
 11. [Enhanced plasma heating via interaction with high-contrast laser and cone-shaped target](https://arxiv.org/abs/2506.06963) by Yuga Karaki et al. 2025
 12. [Morphology of Shocked Lateral Outflows in Colliding Hydrodynamic Flows](https://ui.adsabs.harvard.edu/abs/2022PhPl...29j2901M/abstract) by Markwick et al. 2022
 13. [Cooling and instabilities in colliding radiative flows with toroidal magnetic fields](https://ui.adsabs.harvard.edu/abs/2024MNRAS.529.2087M/abstract) by Markwick et al. 2024
+14. [Modeling hydrodynamics, magnetic fields, and synthetic radiographs for high-energy-density plasma flows in shock-shear targets](https://ui.adsabs.harvard.edu/abs/2020PhPl...27a2303L/abstract) by Yingchao Li et al. 2000
