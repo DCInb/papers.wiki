@@ -10,3 +10,4 @@
     * [Numerical modeling the mass feeding rates onto accretion-modified stars embedded within AGN disks](https://arxiv.org/abs/2505.15048) by Yang Luo and Jianmin Wang 2025
 9. [Radiation-magnetohydrodynamic Simulations of Accretion Flow Formation After a Tidal Disruption
 Event](https://arxiv.org/abs/2506.00109) by Maria Renee Meza, Yanfei Jiang 2025
+10. [The First Day of a Type Ia Supernova from a Double-Degenerate Binary](https://arxiv.org/abs/2507.19722) by Gabriel Kumar et al. 2025
