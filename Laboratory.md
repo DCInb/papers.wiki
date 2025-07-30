@@ -14,3 +14,6 @@
 14. shock-shear experiments and simulations
 > * [Modeling hydrodynamics, magnetic fields, and synthetic radiographs for high-energy-density plasma flows in shock-shear targets](https://ui.adsabs.harvard.edu/abs/2020PhPl...27a2303L/abstract) by Yingchao Li et al. 2020
 > * [Two laser-driven mix experiments to study reshock and shear](https://ui.adsabs.harvard.edu/abs/2013HEDP....9..496W/abstract) by L. Welser Sherrill et al. 2013
+> * [Development of Indirectly Driven Shock Tube Targets for Counter-Propagating Shear-Driven Kelvin-Helmholtz Experiments on the National Ignition Facility](https://ui.adsabs.harvard.edu/abs/2016FuST...70..316C/abstract) by D. Capelli et al. 2016
+> * [Late-Time Mixing Sensitivity to Initial Broadband Surface Roughness in High-Energy-Density Shear Layers](https://ui.adsabs.harvard.edu/abs/2016PhRvL.117v5001F/abstract) by K. A. Flippo et al. 2016
+> * [Instability, mixing, and transition to turbulence in a laser-driven counterflowing shear experiment](https://ui.adsabs.harvard.edu/abs/2013PhPl...20a2707D/abstract) by F. W. Doss et al. 2013
