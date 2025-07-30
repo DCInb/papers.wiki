@@ -18,4 +18,4 @@
 > * [Late-Time Mixing Sensitivity to Initial Broadband Surface Roughness in High-Energy-Density Shear Layers](https://ui.adsabs.harvard.edu/abs/2016PhRvL.117v5001F/abstract) by K. A. Flippo et al. 2016
 > * [Instability, mixing, and transition to turbulence in a laser-driven counterflowing shear experiment](https://ui.adsabs.harvard.edu/abs/2013PhPl...20a2707D/abstract) by F. W. Doss et al. 2013
 15. collision-induced turbulent dynamo
-[Numerical modeling of laser-driven experiments aiming to demonstrate magnetic field amplification via turbulent dynamo](https://ui.adsabs.harvard.edu/abs/2017PhPl...24d1404T/abstract) by P. Tzeferacos et al. 2017
+> * [Numerical modeling of laser-driven experiments aiming to demonstrate magnetic field amplification via turbulent dynamo](https://ui.adsabs.harvard.edu/abs/2017PhPl...24d1404T/abstract) by P. Tzeferacos et al. 2017
