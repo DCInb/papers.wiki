@@ -1,0 +1,1 @@
+1. [High-Energy Photon Generation from Self-Organized Plasma Cavities in Field-Enhanced Laser-Preplasma Interactions](https://arxiv.org/abs/2508.06045) by P. Hadjisolomou et al. 2025
