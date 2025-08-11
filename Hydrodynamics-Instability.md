@@ -5,3 +5,6 @@
 5. [Rossby wave instability in weakly ionized protoplanetary disks. I. azimuthal or vertical B-fields](https://arxiv.org/abs/2407.02103) by Cui Can et al. 2025
 6. [Rossby wave instability in accretion discs with large-scale poloidal magnetic fields](https://ui.adsabs.harvard.edu/abs/2013MNRAS.429.2748Y/abstract) by Cong Yu & Dong Lai 2013
 7. [Interplay between tidal flows and magnetic fields in nonlinear simulations of stellar and planetary convective envelopes](https://arxiv.org/abs/2501.08722) by Astoul & Barker 2024
+8. Crow instability:
+> * [Stability theory for a pair of trailing vortices](https://ui.adsabs.harvard.edu/abs/1970AIAAJ...8.2172C/abstract) by S. C. Crow 1970
+> * [Feasibility of an experiment on clumping induced by the Crow instability along a shocked cylinder](https://pubs.aip.org/aip/pop/article/31/6/062103/3298197/Feasibility-of-an-experiment-on-clumping-induced): experimental design by M. Wandas et al. 2004
