@@ -6,3 +6,6 @@
 6. [Analytic solutions for light curves of supernovae of Type II](https://ui.adsabs.harvard.edu/abs/1980ApJ...237..541A/abstract) by Arnett 1982
 7. [Supernova Remnants with M dwarf surviving companions](https://arxiv.org/abs/2507.01331) by Guoquan Pan et al. 2025
 8. [Ejecta Wakes from Companion Interaction in Type Ia Supernova Remnants](https://ui.adsabs.harvard.edu/abs/2025ApJ...982...60P/abstract) by Prust et al. 2025
+9. [Mass Loss and Subsequent Thermal Evolution of Surviving Helium White Dwarfs Shocked by Thermonuclear Supernovae](https://arxiv.org/pdf/2508.12529) by Tin Long Sunny Wong & Lars Bildsten 2025
+10. [Type IIb Supernova Progenitors in 3D: Variability and Episodic Mass Loss revealed by Radiation-Hydrodynamics
+Simulations](https://arxiv.org/abs/2508.12486) by J. Goldberg Yanfei Jiang et al. 2025
