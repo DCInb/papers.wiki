@@ -20,3 +20,4 @@
 > * [The Shock/Shear platform for planar radiation-hydrodynamics experiments on the National Ignition Facility](https://ui.adsabs.harvard.edu/abs/2015PhPl...22e6303D/abstract) by F. W. Doss et al. 2015
 15. collision-induced turbulent dynamo
 > * [Numerical modeling of laser-driven experiments aiming to demonstrate magnetic field amplification via turbulent dynamo](https://ui.adsabs.harvard.edu/abs/2017PhPl...24d1404T/abstract) by P. Tzeferacos et al. 2017
+> * [Inefficient magnetic-field amplification in supersonic laser-plasma turbulence](https://ui.adsabs.harvard.edu/abs/2021PhRvL.127q5002B/abstract) by A. Bott P. Tzeferacos et al. 2021
