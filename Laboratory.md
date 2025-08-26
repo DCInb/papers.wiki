@@ -21,3 +21,10 @@
 15. collision-induced turbulent dynamo
 > * [Numerical modeling of laser-driven experiments aiming to demonstrate magnetic field amplification via turbulent dynamo](https://ui.adsabs.harvard.edu/abs/2017PhPl...24d1404T/abstract) by P. Tzeferacos et al. 2017
 > * [Inefficient magnetic-field amplification in supersonic laser-plasma turbulence](https://ui.adsabs.harvard.edu/abs/2021PhRvL.127q5002B/abstract) by A. Bott P. Tzeferacos et al. 2021
+16. RTI-induced magnetic field generation
+> * [First Measurements of Rayleigh-Taylor-Induced Magnetic Fields in Laser-Produced Plasmas](https://ui.adsabs.harvard.edu/abs/2012PhRvL.108y5006M/abstract) by M. Manuel et al. 2012
+> * [Magnetic field generation by the Rayleigh-Taylor instability](https://ui.adsabs.harvard.edu/abs/1978PhRvL..41.1715M/abstract) by K. Mima et al. 1978
+> * [Demonstration of Scale-Invariant Rayleigh-Taylor Instability Growth in Laser-Driven Cylindrical Implosion Experiments](https://ui.adsabs.harvard.edu/abs/2020PhRvL.124r5003S/abstract) by J. Sauppe et al. 2020
+17. magnetic field generation in NIF
+> * [Self-Generated Magnetic Fields in the Stagnation Phase of Indirect-Drive Implosions on the National Ignition Facility](https://ui.adsabs.harvard.edu/abs/2017PhRvL.118o5001W/abstract) by C. Walsh et al. 2017
+> * [Biermann battery magnetic fields in ICF capsules: Total magnetic flux generation](https://ui.adsabs.harvard.edu/abs/2021PhPl...28i2705W/abstract) by C. Walsh et al. 2021
