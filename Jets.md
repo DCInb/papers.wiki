@@ -1,0 +1,1 @@
+1. [Magnetized Disruption of Inertially Confined Plasma Flows](https://ui.adsabs.harvard.edu/abs/2019PhRvL.122v5001M/abstract) by M. Manuel et al. 2019
