@@ -1,1 +1,1 @@
-1. [Light curves of time-dependent accretion disk in tidal disruption events](https://arxiv.org/abs/2509.16544) Chenlei Guo & Erlin Qiao by 2025
+1. [Light curves of time-dependent accretion disk in tidal disruption events](https://arxiv.org/abs/2509.16544) by Chenlei Guo & Erlin Qiao 2025
